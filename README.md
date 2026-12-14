@@ -1,6 +1,6 @@
 # Task Tracker
 
-> **Live Demo:** `<DEPLOYED_FRONTEND_URL>`
+> **Live Demo:** https://task-tracker-frontend-opal.vercel.app
 
 A full-stack Task Tracker web application built with **Next.js (App Router, TypeScript, Tailwind CSS)**, **Python FastAPI**, and **PostgreSQL**.
 
