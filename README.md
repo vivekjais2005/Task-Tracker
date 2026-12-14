@@ -1,6 +1,7 @@
 # Task Tracker
 
-> **Live Demo:** https://task-tracker-frontend-opal.vercel.app
+> **Live Demo:** https://task-tracker-frontend-9itezucnu.vercel.app
+> **Backend API:** https://task-tracker-api-sfiq.onrender.com
 
 A full-stack Task Tracker web application built with **Next.js (App Router, TypeScript, Tailwind CSS)**, **Python FastAPI**, and **PostgreSQL**.
 
