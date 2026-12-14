@@ -45,6 +45,16 @@ app.add_middleware(
 )
 
 
+@app.get("/", tags=["health"])
+def root() -> dict[str, str]:
+    return {
+        "status": "ok",
+        "message": "Task Tracker API is running",
+        "docs": "/docs",
+        "health": "/health",
+    }
+
+
 @app.get("/health", tags=["health"])
 def health_check() -> dict[str, str]:
     return {"status": "ok"}
